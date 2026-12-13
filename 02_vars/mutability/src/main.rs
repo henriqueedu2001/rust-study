@@ -1,5 +1,16 @@
 fn main() {
     let x = 3;
     let y = 5;
-    x = y;
+    
+    let mut z = 7;
+    println!("z = {z}");
+
+    z = x;
+    println!("z = {z}");
+    
+    z = y;
+    println!("y = {y}");
+
+    x = y; // shit
+    println!("x = {x}");
 }
